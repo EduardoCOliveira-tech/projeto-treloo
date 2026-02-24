@@ -1,0 +1,5 @@
+{
+  "name": "Kanban Board",
+  "description": "A Kanban board application for managing goals and tasks with drag-and-drop functionality.",
+  "requestFramePermissions": []
+}
